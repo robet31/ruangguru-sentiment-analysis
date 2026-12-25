@@ -1,1 +1,1 @@
-refactor: clean up redundant logic in handler - 2026-12-25
+fix: prevent crash on malformed request - 2026-12-25
