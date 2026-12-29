@@ -1,1 +1,1 @@
-fix: prevent crash on malformed request - 2026-12-25
+fix: resolve conflict between dependencies - 2026-12-29
